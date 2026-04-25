@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Привітання</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Stage 1: landing -->
+  <section id="landing" class="screen landing-screen">
+    <div class="party-bg" aria-hidden="true">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+      <div id="emojiField" class="emoji-field"></div>
+    </div>
+    <button id="startBtn" class="start-btn" type="button">
+      Отримати привітання
+    </button>
+  </section>
+
+  <!-- Stage 2: chat -->
+  <section id="chat" class="screen chat-screen hidden">
+    <aside class="sidebar">
+      <div class="sidebar-top">
+        <div class="brand">
+          <div class="brand-dot"></div>
+          <span>ChatGPT</span>
+        </div>
+        <button class="new-chat" type="button">
+          <span class="plus">＋</span> Новий чат
+        </button>
+      </div>
+      <div class="history">
+        <div class="history-section">Сьогодні</div>
+        <div class="history-item active">Привітання для викладача</div>
+        <div class="history-item">Як здати лабу за ніч</div>
+        <div class="history-item">Ідеї проєктів з NLP</div>
+        <div class="history-section">Раніше</div>
+        <div class="history-item">Pytorch vs TensorFlow</div>
+        <div class="history-item">Що подарувати викладачу</div>
+      </div>
+      <div class="sidebar-bottom">
+        <div class="user-pill">
+          <div class="avatar">С</div>
+          <div class="user-meta">
+            <span class="user-name">Студенти</span>
+            <span class="user-plan">Plus</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <main class="chat-main">
+      <header class="chat-header">
+        <span class="model-name">ChatGPT <small>5.0</small> ▾</span>
+        <div class="header-actions">
+          <span class="header-btn" title="Поділитись">↗</span>
+          <span class="header-btn" title="Профіль">С</span>
+        </div>
+      </header>
+
+      <div id="messages" class="messages"></div>
+
+      <div class="composer">
+        <div class="composer-inner">
+          <div id="composerText" class="composer-text"></div>
+          <span id="composerCaret" class="caret"></span>
+          <button id="sendBtn" class="send-btn" type="button" aria-label="Send">
+            ↑
+          </button>
+        </div>
+        <div class="composer-hint">
+          ChatGPT може помилятись. Перевіряй важливу інформацію.
+        </div>
+      </div>
+    </main>
+  </section>
+
+  <!-- Stage 3: image overlay -->
+  <div id="overlay" class="overlay hidden">
+    <img
+      id="overlayImg"
+      src="images/birthday.png"
+      alt="З Днем народження!"
+    />
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
